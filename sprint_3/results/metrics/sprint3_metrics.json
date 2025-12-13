@@ -1,0 +1,75 @@
+{
+  "config": {
+    "outcome": "job_creation_rate",
+    "treatment": "n_integrator",
+    "group_col": "cbsa_key",
+    "min_year": null,
+    "max_year": null,
+    "ridge_alpha": 10.0,
+    "rf_n_estimators": 300,
+    "rf_max_depth": null,
+    "rf_min_samples_leaf": 20,
+    "rf_random_state": 12,
+    "dml_folds": 3,
+    "dml_random_state": 12
+  },
+  "n_rows_cleaned": 402465,
+  "ridge": {
+    "val": {
+      "rmse": 4.874398579062068,
+      "mae": 0.870980022952439,
+      "r2": 0.0007418623685042647
+    },
+    "test": {
+      "rmse": 4.608734219090955,
+      "mae": 0.8335656342889854,
+      "r2": 0.0016095387942675066
+    },
+    "alpha": 10.0
+  },
+  "decision_tree": {
+    "val": {
+      "rmse": 3.844068990858698,
+      "mae": 0.5782760857326367,
+      "r2": 0.3785331557023288
+    },
+    "test": {
+      "rmse": 3.6854336435283264,
+      "mae": 0.5487215232877201,
+      "r2": 0.3615685274068222
+    },
+    "max_depth": 4,
+    "min_samples_leaf": 100
+  },
+  "random_forest": {
+    "val": {
+      "rmse": 0.7215172914421218,
+      "mae": 0.024066013685385843,
+      "r2": 0.9781057988469359
+    },
+    "test": {
+      "rmse": 0.6372431538800466,
+      "mae": 0.018579971973515557,
+      "r2": 0.98091257020284
+    },
+    "n_estimators": 300,
+    "min_samples_leaf": 20,
+    "max_depth": null
+  },
+  "double_ml": {
+    "method": "manual_fallback",
+    "econml_error": "No module named 'econml'",
+    "fallback": {
+      "available": true,
+      "method": "manual_dml_partialling_out",
+      "ate_beta": -0.0020145554039329963,
+      "ate_se": 0.1037550712017975,
+      "ate_95ci": [
+        -0.2053744949594561,
+        0.2013453841515901
+      ],
+      "notes": "This is a fallback ATE estimate (cross-fit residualization). For CATE/heterogeneity use econml if available."
+    }
+  },
+  "runtime_seconds": 1272.9789080619812
+}

@@ -1,0 +1,15 @@
+parm,estimate,stderr,rsq,n
+robothub (m1),,,,
+hasinteg_m1,0.2419,0.07756,0.05146,250.0
+robothub (m2),,,,
+hasinteg_m2,0.2465,0.08597,0.08207,250.0
+union_mem_m2,0.01552,0.005349,,
+topmanuf30yr_m2,-0.05441,0.08841,,
+robothub (m3),,,,
+hasinteg_m3,0.1955,0.08624,0.133,250.0
+union_mem_m3,0.01637,0.005126,,
+topmanuf30yr_m3,-0.08223,0.09049,,
+pctpophsgrad,0.007648,0.006134,,
+pctpopbachdeg,0.01324,0.00881,,
+stempct,0.008282,0.01199,,
+prodpct,0.02049,0.009091,,
